@@ -8,8 +8,7 @@ Ik heb een minisymposium gevolgd over digitale toegankelijkheid.
 
 **Waar kun je aan denken bij het maken van een website?**
 * Wat als je slecht kunt zien?
-   * Zoom optie
-Schermlezer
+   * Schermlezer
 * Wat als je niet goed kunt horen?
    * Ondertiteling
 * Wat als je niet goed kunt bewegen?
