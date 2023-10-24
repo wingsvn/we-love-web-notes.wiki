@@ -1,4 +1,4 @@
-# 19.09.2023 minisymposium: digitale toegankelijkheid
+# minisymposium: digitale toegankelijkheid
 
 Ik heb een minisymposium gevolgd over digitale toegankelijkheid.
 
