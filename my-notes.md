@@ -34,12 +34,12 @@ Ik heb een minisymposium gevolgd over digitale toegankelijkheid.
 * één punt maken per paragraaf
 * maximaal 7-8 zinnen 
 * opsommingen 
-* toegankelijke taal gebruiken, geen jargon, maar jip en janneke taal
-* niet er om heen draaien, maar eerst je punt maken en daarna uitleggen
+* toegankelijke taal 
+* niet er om heen draaien, maar eerst je punt maken
 * in actieve vorm schrijven
-* visuele inhoud gebruiken ter ondersteuning
+* visuele inhoud gebruiken
 * chunk your content
-* wit ruimte gebruiken: maakt het overzichtelijker en geeft meer rust
+* wit ruimte gebruiken
 
 
 **Ondertiteling**
