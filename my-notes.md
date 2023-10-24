@@ -45,8 +45,6 @@ Ik heb een minisymposium gevolgd over digitale toegankelijkheid.
 **Ondertiteling**
 * Subtitles: letterlijke vertaling van gesproken tekst
 * CC: letterlijke vertaling van gesproken tekst, met toevoeging van achtergrondgeluiden (iemand die doof of slechthorend is krijgt hiermee het verhaal beter mee)
- * dichtklappen van de deur
- * trein die langs rijdt
 * Transcript: een woord voor woord geschreven vertaling van een audio, vaak een hele lap tekst
 
 **Design thinking cycle**
