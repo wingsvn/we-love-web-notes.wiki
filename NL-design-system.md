@@ -1,4 +1,4 @@
-24.11.2023 we love web with
+24.11.2023 we love web met Yolijn van der Kolk
 
 NL design system intro
 * een gezamenlijk design system voor de overheid
