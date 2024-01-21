@@ -1,5 +1,3 @@
-
-***
 19.01.2023 toegankelijkheid met Fenna de Wilde
 
 Fenna (oud-cmd'r) en haar team hebben een aantal awards gekregen voor beste website van het jaar o.a. vanwege mooie animaties die ze op hun websites hebben gebruikt. Websites met coole animaties zien er tof uit, maar zijn soms minder toegankelijk.
